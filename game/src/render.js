@@ -605,10 +605,10 @@ function drawHeader(ctx, view) {
   ctx.fillStyle = '#3d7a2e';
   ctx.font = 'bold 26px sans-serif';
   ctx.textAlign = 'left';
-  ctx.fillText('Sunnybrook Garden', 20, 40);
+  ctx.fillText('Sunnybrook Garden', 20, 32);
   ctx.fillStyle = '#5b4632';
   ctx.font = '15px sans-serif';
-  ctx.fillText('grow · water · harvest', 268, 40);
+  ctx.fillText('grow · water · harvest', 20, 56);
 
   // Day + season chip.
   ctx.fillStyle = season.season.accent;
